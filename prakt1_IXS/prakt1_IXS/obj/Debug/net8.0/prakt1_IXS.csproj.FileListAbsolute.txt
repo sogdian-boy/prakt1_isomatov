@@ -1,0 +1,14 @@
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\bin\Debug\net8.0\prakt1_IXS.exe
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\bin\Debug\net8.0\prakt1_IXS.deps.json
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\bin\Debug\net8.0\prakt1_IXS.runtimeconfig.json
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\bin\Debug\net8.0\prakt1_IXS.dll
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\bin\Debug\net8.0\prakt1_IXS.pdb
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\obj\Debug\net8.0\prakt1_IXS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\obj\Debug\net8.0\prakt1_IXS.AssemblyInfoInputs.cache
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\obj\Debug\net8.0\prakt1_IXS.AssemblyInfo.cs
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\obj\Debug\net8.0\prakt1_IXS.csproj.CoreCompileInputs.cache
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\obj\Debug\net8.0\prakt1_IXS.dll
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\obj\Debug\net8.0\refint\prakt1_IXS.dll
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\obj\Debug\net8.0\prakt1_IXS.pdb
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\obj\Debug\net8.0\prakt1_IXS.genruntimeconfig.cache
+C:\Users\st310-10\Desktop\ИХС\prakt1_IXS\prakt1_IXS\obj\Debug\net8.0\ref\prakt1_IXS.dll
